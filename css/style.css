@@ -1,0 +1,373 @@
+.top-bg {
+    background-color: #131921;
+}
+
+.amazon-log {
+    height: 40px;
+}
+
+.amazon-logo:hover {
+    border: 1px solid white;
+}
+
+.deliver {
+    font-size: 12px;
+    color: #CCCCCC;
+    text-decoration: none;
+}
+
+.delivery:hover {
+    border: 1px solid white;
+}
+
+.magnifier-bg {
+    background-color: #FEBD69;
+}
+
+#flag {
+    height: 50px;
+    width: 50px;
+}
+
+.border-flag:hover {
+    border: 1px solid white;
+}
+
+.sign {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+}
+
+.hello {
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    /* line-height: 44px; */
+    color: rgb(255, 255, 255);
+
+}
+.hello1 {
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    /* line-height: 44px; */
+    color: rgb(255, 255, 255);
+
+}
+
+.en {
+    position: relative;
+    
+    top: 11px;
+    font-weight: bold;
+}
+.en1{
+    position: relative;
+        left: 3px;
+}
+
+.account {
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 15px;
+    color: rgb(255, 255, 255);
+}
+.account1 {
+    font-family: "Amazon Ember", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 15px;
+    color: rgb(255, 255, 255);
+}
+
+.second-bg {
+    background-color: #232F3E;
+}
+
+.all:hover
+{
+    background-color: #d2d2d2;
+    border: 1px solid #d2d2d2;
+}
+
+.search:hover
+{
+    background-color: orange;
+}
+
+.custom-item a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 2px 2px;
+    border: 2px solid transparent;
+    font-size: 15px;
+}
+
+.custom-item:hover a {
+    border-color: white;
+}
+
+.list-inline-item {
+    margin-right: 4px !important;
+}
+
+.thirdnav-item a {
+    text-decoration: none;
+    font-size: small;
+    color: #232F3E;
+}
+
+.thirdnav-item a:hover {
+    color: #465F80;
+    border-bottom: 1px solid #465F80;
+}
+
+.third-border-bottom {
+    border-bottom: 2px solid #aba9abc2;
+}
+
+.hydration a {
+    text-decoration: none;
+    font-size: 15px;
+    color: #131921;
+}
+
+.hydration align-self:hover {
+    text-decoration: none;
+    font-size: 15px;
+    color: #131921;
+}
+
+.ananya {
+    height: 50px;
+}
+
+.ananya-box {
+    margin-left: 150px;
+}
+
+.lipstick {
+    height: 50px;
+}
+
+.lakme {
+    height: 35px;
+}
+
+.shop-lakme {
+    color: rgb(41, 129, 164);
+    font-size: 12px;
+}
+
+.sponsored {
+    font-size: small;
+    text-decoration: none;
+    color: gray;
+}
+
+.sponsored:hover {
+    font-size: small;
+    text-decoration: none;
+    color: gray;
+}
+
+.breadcrumb a {
+    font-size: 12px;
+    color: gray;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: black;
+    text-decoration: underline;
+}
+
+.visit {
+    color: #217BC2;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.visit:hover {
+    color: black;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+.star {
+    color: #ffc001;
+}
+
+.ratings a {
+    color: #217BC2;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.ratings a:hover {
+    color: black;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.tool {
+    background-color: black;
+    color: white;
+    font-size: small;
+    border-radius: 5px;
+}
+
+.tool-niche {
+    font-size: small;
+}
+
+.pink {
+    color: #CF1C46;
+}
+
+.mrp {
+    color: rgba(128, 128, 128, 0.611);
+    font-size: 12px;
+}
+
+.card {
+
+    width: 170px;
+}
+
+.content-card a {
+    color: black;
+    text-decoration: none;
+}
+
+.cashback-text {
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.mycard {
+    width: 270px;
+}
+
+.free-delivery {
+    font-size: 15px;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.details a {
+    color: #217BC2;
+}
+
+.green {
+    color: green;
+}
+
+.location {
+    color: #217BC2;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.ships {
+    font-size: small;
+    color: rgba(109, 108, 108, 0.796);
+}
+
+.btn-orange {
+    background-color: #FFA41C;
+}
+
+.btn-orange:hover {
+    background-color: #FFA41C;
+}
+
+.btn-yellow {
+    background-color: #FFD814;
+}
+
+.btn-yellow:hover {
+    background-color: #FFD814;
+}
+
+.lip img {
+    height: 50px;
+    width: 50px;
+}
+
+.lip2 {
+    height: 50px;
+    width: 50px;
+    background-color: #abaaaa;
+}
+
+.lip img:hover {
+    border: 1px solid rgba(8, 0, 255, 0.66) !important;
+}
+
+.lip2:hover {
+    border: 1px solid rgba(8, 0, 255, 0.66);
+}
+
+.click {
+    color: #217BC2;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.click:hover {
+    color: black;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-list li {
+    padding: 10px 0;
+   color: #7c7a7a;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.menu-list li:hover {
+    color: #007185;
+    background-color: rgb(224, 224, 224);
+}
+
+.arrow {
+    font-size: 25px;
+    color: #555;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar-box {
+        padding: 15px;
+    }
+    .menu-list li {
+        font-size: 14px;
+    }
+}
